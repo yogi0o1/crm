@@ -1,0 +1,106 @@
+{
+  "theme_and_archetype": {
+    "domain": "CRM / Enterprise SaaS",
+    "theme": "Dual (Light + Dark Mode)",
+    "archetype": "Archetype 4 (Swiss & High-Contrast)",
+    "reasoning": "Authority, clarity, function-first. The CRM user needs to track deals, manage tasks, and analyze metrics efficiently without visual noise. High-contrast grids improve data legibility and operational speed."
+  },
+  "typography": {
+    "heading_font": "Cabinet Grotesk",
+    "body_font": "IBM Plex Sans",
+    "rules": {
+      "headings": "Tracking tight (tracking-tight), use font-medium to font-bold to differentiate. Never use Inter for headings.",
+      "body": "Clear readable leading. Minimal embellishment.",
+      "hierarchy": "H1 maxes at text-4xl sm:text-5xl. H2 uses text-2xl sm:text-3xl. Standard body is text-sm or text-base.",
+      "overlines": "Uppercase, tiny text-xs, wide spacing (tracking-[0.2em])."
+    }
+  },
+  "color_palette": {
+    "mode": "high-contrast-swiss",
+    "light": {
+      "background": "hsl(0 0% 100%)",
+      "foreground": "hsl(240 10% 10%)",
+      "primary": "hsl(222 100% 33%)",
+      "primary_foreground": "hsl(0 0% 100%)",
+      "border": "hsl(240 10% 90%)",
+      "muted": "hsl(240 5% 96%)",
+      "muted_foreground": "hsl(240 5% 45%)"
+    },
+    "dark": {
+      "background": "hsl(240 10% 4%)",
+      "foreground": "hsl(0 0% 98%)",
+      "primary": "hsl(217 100% 60%)",
+      "primary_foreground": "hsl(240 10% 4%)",
+      "border": "hsl(240 10% 15%)",
+      "muted": "hsl(240 10% 9%)",
+      "muted_foreground": "hsl(240 5% 65%)"
+    },
+    "accents": {
+      "danger": "#FF3B30",
+      "success": "#00C752",
+      "warning": "#FFCC00"
+    },
+    "rules": "No gradients. Only solid fills. Use explicit hover states (e.g. hover:bg-foreground hover:text-background)."
+  },
+  "layout_and_spacing": {
+    "strategy": "The 'Control Room' Grid",
+    "rules": [
+      "Use F-pattern scanning. Place 'North Star' Metrics in the top-left.",
+      "Collapsible left sidebar for vertical scaling (do not use top-nav for main CRM routing).",
+      "Grid Base: grid-cols-1 md:grid-cols-4 lg:grid-cols-12 with tight gap-4 or gap-6.",
+      "Every pixel utilized: widgets must stretch (h-full) to match neighbors.",
+      "Avoid floating cards. Use sharp, flat rectangles with 1px border and maximum rounded-sm."
+    ]
+  },
+  "surface_and_micro_themes": {
+    "dashboard_widgets": "Flat background, 1px subtle border (border-border), no shadow. On hover, slight border color darken but NO translate lift to prevent jitter in dense tables.",
+    "tables": "Dense rows. Sticky headers. Use high-contrast hover states on rows. Avoid rounded corners on inner table elements.",
+    "modals_and_drawers": "Solid backgrounds. Sharp borders. No glassmorphism in CRM core UI to prevent data refraction and distraction."
+  },
+  "components_strategy": {
+    "html_elements": "Use standard HTML/Tailwind for the macro-layout (Sidebar, Main Content Area, CSS Grids).",
+    "shadcn": [
+      "Table", "Dialog", "Tabs", "Select", "Button", "Input", "DropdownMenu", "Badge"
+    ],
+    "charts": "Recharts or Shadcn Charts. Line charts for Revenue, Pie for Lead Status, Bar for Deals. Use strict solid colors matching the accents.",
+    "icons": "Phosphor Icons (@phosphor-icons/react) preferred for dense dashboards. Use standard weights."
+  },
+  "motion_and_interactions": {
+    "rules": [
+      "Minimalist animations. Snappy transitions (0.15s ease).",
+      "Focus States (Critical): High-contrast focus rings (focus:ring-2 focus:ring-primary focus:ring-offset-1) on all inputs/buttons.",
+      "Respect prefers-reduced-motion."
+    ]
+  },
+  "media_urls": [
+    {
+      "category": "user_avatar",
+      "url": "https://images.unsplash.com/photo-1769636929388-99eff95d3bf1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NzMwNTI1NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Young woman with short black hair"
+    },
+    {
+      "category": "user_avatar",
+      "url": "https://images.unsplash.com/photo-1576558656222-ba66febe3dec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NzMwNTI1NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Man wearing grey jacket"
+    },
+    {
+      "category": "user_avatar",
+      "url": "https://images.unsplash.com/photo-1655249493799-9cee4fe983bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc3NzMwNTI1NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Person with a grey sweater"
+    },
+    {
+      "category": "company_logo",
+      "url": "https://images.unsplash.com/photo-1770210217380-d78a69acdc77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMG1vZGVybiUyMGNvbXBhbnklMjBsb2dvfGVufDB8fHx8MTc3NzM1NzkyMXww&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract concentric circles AI logo"
+    }
+  ],
+  "testing": {
+    "requirements": "All interactive and key informational elements MUST include a 'data-testid' attribute in kebab-case representing their role (e.g., data-testid='login-submit-button', data-testid='sidebar-deals-link')."
+  },
+  "instructions_to_main_agent": [
+    "Load Cabinet Grotesk and IBM Plex Sans via Google Fonts or fontsource.",
+    "Install @phosphor-icons/react or use lucide-react if strictly required, but customize stroke width for density.",
+    "Construct the main dashboard wrapper with pure HTML/Tailwind grids.",
+    "Implement the Shadcn components (Table, Dialog, Tabs) but override their default styles to match the flat, high-contrast, sharp-corner aesthetic."
+  ]
+}
